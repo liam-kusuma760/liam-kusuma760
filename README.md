@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Liam Kusuma 👋
 
-<!--
-**liam-kusuma760/liam-kusuma760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer interested in automation, practical tools, and open-source projects.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently building practical tools and automation scripts
+- Learning more about APIs, browser automation, and clean backend systems
+- Interested in open-source projects and developer productivity
+- Based in Taiwan
+
+## Tech
+
+- Python
+- JavaScript / TypeScript
+- Git & GitHub
+- Web APIs
+
+## Currently
+
+- Working on personal automation and developer tools
+- Exploring open-source projects
